@@ -1,0 +1,17 @@
+.gradle/
+.idea/
+build/
+*/build/
+captures/
+
+local.properties
+
+backend/.venv/
+backend/__pycache__/
+*.pyc
+
+.env
+backend/.env
+
+.DS_Store
+Thumbs.db
